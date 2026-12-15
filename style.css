@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+* {
+   margin: 0;
+   padding: 0px;
+   box-sizing: border-box;
+}
+
+body {
+background-color: #D8CFC0;
+COLOR: #2B2A27;
+ font-family: 'Fraunces';
+}
+
+header {
+padding: 2rem;
+background-image: url("images/1020276490573452552.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+min-height: 200px;
+text-align: center;
+}
+
+h1{
+ color: #92432d;
+ font-size: 3rem;
+
+}
+#titulo-header {
+text-shadow: 2px 2px 4px #895d05e9;
+    }
+main {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    font-size: 1.3rem;
+margin: auto;
+max-width: 800px;
+width: 100%;
+}
+
+section {
+display: flex;
+flex-direction: column;
+gap:0.5rem;
+
+}
+
+h2 {
+    color: #746d4a;
+    font-size: 1.9rem;
+}
+
+figure {
+text-align: center;
+color:#74726f;
+font-size: 1rem;
+}
+
+img {
+    width: 20rem;
+border-radius: 100px;
+}
+
+a {
+    color:#7f575b;
+}
+
+#sobre-mim {
+    text-align: center;
+}
+ul {
+    margin-left: 1.5rem;
+    }
+
+ul li {
+        padding: 0.2rem;
+
+}    
+
+ol {
+     margin-left: 1.5rem;   
+
+    }
+
+ol li {
+    padding: 0.2rem;
+}
+
+.anime, .filmes, .objetivo {
+    font-weight: 600;
+}
+
+footer {
+    background-color: #B85D43;
+    padding: 1rem;
+    text-align: center;
+}
+
+.titulo-footer {
+    color: #cef29792;
+}
+.paragrafo-footer {
+color:#fae6ba;
+}
