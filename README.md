@@ -1,6 +1,6 @@
 ## Sobre Mim — Página Pessoal
 
-Página web desenvolvida para apresentar um pouco sobre quem eu sou, meus interesses e meus objetivos na área de tecnologia. Projeto criado durante meus estudos no curso técnico de **Informática para Internet** e publicado como parte do meu portfólio inicial.
+Página web desenvolvida para apresentar um pouco sobre quem eu sou, meus interesses e meus objetivos na área de tecnologia. Projeto criado durante meus estudos no curso de programação da plataforma **Neps Academy** e publicado como parte do meu portfólio inicial.
 
 🔗 **Acesse o projeto online:** [Clique aqui para visualizar](https://dreanny.github.io/sobre-mim/)
 
@@ -26,5 +26,5 @@ Página web desenvolvida para apresentar um pouco sobre quem eu sou, meus intere
 ## 👩‍💻 Autora
 
 Feito por **Kauanny Porto Guido**
-* [GitHub](https://github.com)
-* [LinkedIn](https://linkedin.com)
+* [GitHub](https://github.com/dreanny)
+* [LinkedIn](https://linkedin.com/in/kauanny-porto-guido-14a258318/)
