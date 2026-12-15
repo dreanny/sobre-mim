@@ -2,7 +2,7 @@
 
 Página web desenvolvida para apresentar um pouco sobre quem eu sou, meus interesses e meus objetivos na área de tecnologia. Projeto criado durante meus estudos no curso técnico de **Informática para Internet** e publicado como parte do meu portfólio inicial.
 
-🔗 **Acesse o projeto online:** [Clique aqui para visualizar](https://github.io)
+🔗 **Acesse o projeto online:** [Clique aqui para visualizar]([https://github.io](https://dreanny.github.io/sobre-mim/)
 
 ---
 
